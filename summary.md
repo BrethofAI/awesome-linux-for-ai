@@ -1,3 +1,3 @@
-## Facts 2026-11-30 — 14 entries, 0 change(s)
+## Facts 2026-12-07 — 14 entries, 0 change(s)
 
 No changes.
