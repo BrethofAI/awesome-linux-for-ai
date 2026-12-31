@@ -56,21 +56,18 @@ To be on the list:
 - Active maintenance — a release, point release, or kernel rebase in
   the last 12 months.
 - A real artefact (not a "coming soon" landing page).
-- Covered in Nova's ep_002 — either in the main verdict block or the
-  Snub Round.
+- One of the best of its kind: we would tell a friend to look at it.
+  Everything else stays off the list.
 
 ## Tier legend
 
 - **🟢 Tier S — Winner.** The one to install. Single entry: CachyOS.
 - **🟡 Tier A — Runner-up.** Excellent for AI work, with one trade-off
-  you accept up front: a setup ritual (Arch) or an older base (Pop!_OS).
+  you accept up front: a setup ritual (Arch) or an LTS base that arrives late (Pop!_OS).
 - **🟡 Tier B — With caveats.** Will run AI workloads, but with known
   friction — driver lag or packaging quirks.
 - **🔴 Tier C — Not for an AI desktop.** Either positioned for a
   different use case (server / fleet), or actively deprecated for AI.
-- **🚫 Snub Round.** Distros Nova called out by name in the episode
-  for being beside-the-point: pretty, themed, or basically Arch
-  again. Listed for completeness.
 
 The per-entry tag pills carry the specific reasons (e.g. *NVIDIA ~2
 releases behind*, *btrfs default*, *DKMS dance*, *Snap forced*).

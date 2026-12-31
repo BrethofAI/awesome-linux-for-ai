@@ -11,15 +11,23 @@ The companion video — **[Nova ep 002: Best OS for Local AI in 2026](https://br
 
 ## Contributing
 
-Open an issue with:
+A tool is here because we would tell a friend to look at it, and for no
+other reason. We leave out what is merely fine, and we take out what has been
+overtaken. Nobody can pay for a place.
 
-- The distro name + homepage URL.
-- The tier you think it belongs to + one paragraph on **why specifically for AI workloads** — driver cadence, kernel currency, CUDA path, etc. General desktop-friendliness isn't enough.
-- A receipt for any factual claim (driver release date, packaging quirk, etc).
+**You use something great that is missing?** Open an issue with its link and
+tell us what makes it a must-see. For a distro, say why it matters
+for AI work in particular (drivers, kernel, CUDA path), with a link for each
+fact. Mistakes and dead links are welcome as issues too.
+Entries live as one YAML file each under `entries/`; this README is
+generated from them.
 
-Entries live as one YAML file per distro under `entries/`. This
-README is generated from them by [`scripts/gen_awesome_readme.py`](scripts/gen_awesome_readme.py)
-— so edit the YAML, not this README.
+**You made the tool?** This list is our own choice, so we don't take
+submissions from makers here. Your place is with our two sister projects,
+which are open to every working product: add it to
+[The Global Almanac](https://theglobalalmanac.com/), the catalog, and
+launch it on [Debut Week](https://debutweek.com/submit/), where new software
+starts every Monday.
 
 ## License
 
