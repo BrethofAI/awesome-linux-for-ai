@@ -55,7 +55,7 @@ To be on the list:
   the last 12 months.
 - A real artefact (not a "coming soon" landing page).
 - The best of the best at its job. Working, popular or well known is not
-  enough. The one entry marked 🔴 is here as a warning.
+  enough.
 
 ## How to read it
 
@@ -63,6 +63,5 @@ To be on the list:
   on a server.
 - **🟡 The runners-up.** Excellent, with trade-offs. The entry says which.
 - **🔵 For one special job.** Good at that, and not for an AI workstation.
-- **🔴 Not our pick.** Often recommended elsewhere, and why we don't.
 
 The pills on each entry carry the specific reasons.

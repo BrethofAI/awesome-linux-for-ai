@@ -12,7 +12,8 @@ tier-a: >
   older base. Omarchy is Arch with the setup done, coding agents and
   local models included, a month behind Arch by default. Plain Arch has
   the newest packages and the best wiki in Linux, if you are happy to
-  configure the machine yourself.
+  configure the machine yourself. Fedora is the one we love and wish were
+  left alone.
 
 server: >
   A machine in the corner or in a data centre, with no desktop on it.
@@ -21,6 +22,3 @@ server: >
 tier-c: >
   Not for your AI workstation. Each is here for one thing it does better
   than the rest, or, in Mint's case, because we still like it.
-
-tier-b: >
-  Everybody will recommend it to you, so here is why we don't.

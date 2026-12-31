@@ -55,7 +55,7 @@ To be on the list:
   the last 12 months.
 - A real artefact (not a "coming soon" landing page).
 - The best of the best at its job. Working, popular or well known is not
-  enough. The one entry marked 🔴 is here as a warning.
+  enough.
 
 ## How to read it
 
@@ -63,7 +63,6 @@ To be on the list:
   on a server.
 - **🟡 The runners-up.** Excellent, with trade-offs. The entry says which.
 - **🔵 For one special job.** Good at that, and not for an AI workstation.
-- **🔴 Not our pick.** Often recommended elsewhere, and why we don't.
 
 The pills on each entry carry the specific reasons.
 
@@ -71,10 +70,9 @@ The pills on each entry carry the specific reasons.
 ## Contents
 
 - [Desktop: the best](#desktop-the-best) (1)
-- [Desktop: the runners-up](#desktop-the-runners-up) (3)
+- [Desktop: the runners-up](#desktop-the-runners-up) (4)
 - [Server: the best](#server-the-best) (1)
 - [For one special job](#for-one-special-job) (3)
-- [Not our pick, and why](#not-our-pick-and-why) (1)
 
 <!-- The list below is generated from entries/*.yaml by scripts/gen_awesome_readme.py. Edit the YAML, not this section. -->
 
@@ -87,7 +85,7 @@ One entry, because there is no contest. Drivers, upkeep, installing software, co
 
 ## Desktop: the runners-up
 
-Very good, and each asks something of you that CachyOS doesn't. Pop!_OS works out of the box with the NVIDIA driver included, on an older base. Omarchy is Arch with the setup done, coding agents and local models included, a month behind Arch by default. Plain Arch has the newest packages and the best wiki in Linux, if you are happy to configure the machine yourself.
+Very good, and each asks something of you that CachyOS doesn't. Pop!_OS works out of the box with the NVIDIA driver included, on an older base. Omarchy is Arch with the setup done, coding agents and local models included, a month behind Arch by default. Plain Arch has the newest packages and the best wiki in Linux, if you are happy to configure the machine yourself. Fedora is the one we love and wish were left alone.
 
 - **[Pop!_OS (COSMIC)](https://system76.com/pop)** — 🟡 LTS base, arrives late · COSMIC desktop · Rust DE · No snap (Flatpak) · NVIDIA ISO · Own kernel + driver · Ubuntu 26.04 base  
   System76's Pop!_OS with the COSMIC desktop — Rust-based, the only fully from-scratch desktop project in this category. COSMIC went stable with Pop!_OS 24.04 LTS on 2025-12-11, and Pop!_OS 26.04 LTS followed on 2026-11-24. System76 strips snap (Flatpak is the default), ships a dedicated NVIDIA ISO with the proprietary driver preinstalled, and carries its own kernel and driver on top of the base. The price is the base: an Ubuntu LTS with the older packages that brings, and the 26.04 release came seven months after Ubuntu 26.04 itself.
@@ -95,6 +93,8 @@ Very good, and each asks something of you that CachyOS doesn't. Pop!_OS works ou
   Arch with the setup already done, by DHH, and the distro built most openly around AI agents. Launchers for more than twenty coding agents (Claude Code, Codex, OpenCode, Pi, Qwen Code and others), each new release packaged within the hour. Since 4.6 (2026-12-02) those agents can run on a model on your own machine: `omarchy models list` shows what fits your hardware, and the NVIDIA container toolkit comes installed on NVIDIA machines. There are images for the DGX Spark and RTX Spark too. Every update takes a snapshot you can boot back into. What it costs you: the stable channel runs a month behind Arch, so new NVIDIA drivers arrive later than on CachyOS, unless you switch to the edge channel. And the desktop is Hyprland, driven from the keyboard, with DHH's choices made for you: you like that or you don't.
 - **[Arch Linux](https://archlinux.org)** — 🟡 Setup ritual · Rolling · AUR · Maximum transparency · Best wiki in Linux · pacman  
   Vanilla Arch. The 2020-era "breaks every Tuesday" reputation is outdated in 2026. Setup is a project, not an install — but configure everything yourself and you get maximum transparency, current packages, and the best wiki in Linux. AUR has a recipe for every CUDA / NVIDIA / ROCm release.
+- **[Fedora Workstation 45](https://fedoraproject.org/workstation)** — 🟡 We love it · Red Hat's test field · Fedora 45 · Wayland / PipeWire / HDR first · SELinux setup · NVIDIA via RPM Fusion  
+  We love Fedora. We used it for years, and how it looks, how it feels and how you work in it are great; there is little to say against the desktop itself. What we can't forgive is the direction: Red Hat uses it as the test field for what it is working on, so new things (Wayland, PipeWire, HDR) land here first, ready or not, and a new release comes every six months. A real waste of a lovely Linux. For AI work, know that SELinux can block containers and mounts until you set it up, and that the NVIDIA driver comes from RPM Fusion, not from Fedora itself.
 
 ## Server: the best
 
@@ -113,13 +113,6 @@ Not for your AI workstation. Each is here for one thing it does better than the 
   The steady one: conservative, runs for years, and a more honest desktop than Ubuntu, because nobody is selling you anything on it. Not for an AI desktop, though: NVIDIA drivers live in non-free + contrib; DKMS silently fails unless you install kernel-headers first; stable and backports both still ship the 550.163.01 driver (`550.163.01-4~bpo13+1`), and it fails to build against the 7.2 kernel now in trixie-backports (Debian bug #1148283, 2026-09-18). A new stable release comes every two years, so the packages are old.
 - **[Linux Mint 27](https://linuxmint.com)** — 🔵 Soft spot · Cinnamon · No snap · Ubuntu 26.04 LTS base · Supported until 2031 · Drivers arrive late  
   Our soft spot. Mint was one of the first Linuxes we spent a long time on, and we still like its interface: Cinnamon is calm, familiar and stays out of your way, and Mint refuses snap. We think it has gone in the wrong direction since, and CachyOS is now the better first Linux. Mint 27 "Adrien" came out in December 2026 on the Ubuntu 26.04 base and is supported until 2031, so drivers and kernel follow Ubuntu LTS and arrive late for new cards.
-
-## Not our pick, and why
-
-Everybody will recommend it to you, so here is why we don't.
-
-- **[Fedora Workstation 45](https://fedoraproject.org/workstation)** — 🔴 Breaks too often · Fedora 45 · Red Hat's test field · SELinux friction · NVIDIA via RPMFusion  
-  It would be great if Red Hat didn't use it as the test field for everything it is working on. New desktop technology lands here first (Wayland, PipeWire, HDR), and so does the breakage: a new release every six months, and upgrades that break things too often. For AI work it adds its own friction: SELinux blocks containers and mounts, and NVIDIA needs RPMFusion, signed kernel modules and a reboot dance.
 
 <!-- LIST:END -->
 

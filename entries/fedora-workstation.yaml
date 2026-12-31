@@ -1,17 +1,18 @@
 name: Fedora Workstation 45
 slug: fedora-workstation
 url: https://fedoraproject.org/workstation
-category: tier-b
-category_label: Not our pick, and why
-tagline: 'It would be great if Red Hat didn''t use it as the test field for everything it is working on. New desktop technology lands here first (Wayland, PipeWire, HDR), and so does the breakage: a new release every six months, and upgrades that break things too often. For AI work it adds its own friction: SELinux blocks containers and mounts, and NVIDIA needs RPMFusion, signed kernel modules and a reboot dance.'
+category: tier-a
+category_label: 'Desktop: the runners-up'
+tagline: 'We love Fedora. We used it for years, and how it looks, how it feels and how you work in it are great; there is little to say against the desktop itself. What we can''t forgive is the direction: Red Hat uses it as the test field for what it is working on, so new things (Wayland, PipeWire, HDR) land here first, ready or not, and a new release comes every six months. A real waste of a lovely Linux. For AI work, know that SELinux can block containers and mounts until you set it up, and that the NVIDIA driver comes from RPM Fusion, not from Fedora itself.'
 tags:
-- 🔴 Breaks too often
-- Fedora 45
+- 🟡 We love it
 - Red Hat's test field
-- SELinux friction
-- NVIDIA via RPMFusion
+- Fedora 45
+- Wayland / PipeWire / HDR first
+- SELinux setup
+- NVIDIA via RPM Fusion
 list: linux-for-ai
 added: '2026-04-30'
-category_order: 4
+category_order: 1
 verified: '2026-12-31'
-rank: 1
+rank: 4
