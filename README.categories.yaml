@@ -10,12 +10,14 @@ tier-s: >
   one.
 
 tier-a: >
-  No "Winner" status, but the best choices outside of Tier S. Arch
+  No "Winner" status, but the best choices outside of Tier S, best first. Arch
   gives you the best long-term ergonomics if you are happy to spend a
   weekend configuring the machine — current packages, the best wiki
   in Linux, and AUR recipes for every CUDA / NVIDIA / ROCm release.
   Pop!_OS is the opposite trade: it works out of the box with the
   NVIDIA driver included, on an Ubuntu LTS base that arrives late.
+  Omarchy is Arch with the weekend already spent for you, coding
+  agents and local models included, a month behind Arch by default.
 
 tier-b: >
   These distros will run AI workloads, but each has a known friction
@@ -24,6 +26,7 @@ tier-b: >
   pipeline that ships with the system. Workable, with eyes open.
 
 tier-c: >
-  Positioned for a different use case — set-and-forget servers or
-  identical-fleet reproducibility — and wrong for an AI workstation in 2026 specifically. Each one is
-  still a great Linux distro for its actual job; just not this one.
+  The best at another job: a fleet of identical machines (NixOS), a
+  server you set up once and forget (Debian), somebody's first Linux
+  after Windows (Mint). A must-see for that job, and not our pick for
+  an AI workstation.

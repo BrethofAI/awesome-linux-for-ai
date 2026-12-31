@@ -108,7 +108,7 @@ def render() -> str:
         intro = (cat_intros.get(c["slug"]) or "").strip()
         if intro:
             out.append(intro + "\n")
-        for e in sorted(c["items"], key=lambda e: str(e.get("name", "")).lower()):
+        for e in sorted(c["items"], key=lambda e: (e.get("rank", 999), str(e.get("name", "")).lower())):
             name, url = e.get("name", "?"), (e.get("url") or "")
             tag = badges(e.get("tags"), BADGES)
             tagline = (e.get("tagline") or "").strip()

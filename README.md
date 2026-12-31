@@ -63,11 +63,13 @@ To be on the list:
 
 - **🟢 Tier S — Winner.** The one to install. Single entry: CachyOS.
 - **🟡 Tier A — Runner-up.** Excellent for AI work, with one trade-off
-  you accept up front: a setup ritual (Arch) or an LTS base that arrives late (Pop!_OS).
+  you accept up front: an LTS base that arrives late (Pop!_OS), a stable
+  channel a month behind Arch (Omarchy) or a setup ritual (Arch).
 - **🟡 Tier B — With caveats.** Will run AI workloads, but with known
   friction — driver lag or packaging quirks.
-- **🔴 Tier C — Not for an AI desktop.** Either positioned for a
-  different use case (server / fleet), or actively deprecated for AI.
+- **🔵 Tier C — Best at another job.** The one to take for a fleet (NixOS),
+  a server (Debian) or a first Linux after Windows (Mint), not for an AI
+  workstation.
 
 The per-entry tag pills carry the specific reasons (e.g. *NVIDIA ~2
 releases behind*, *btrfs default*, *DKMS dance*, *Snap forced*).
@@ -76,9 +78,9 @@ releases behind*, *btrfs default*, *DKMS dance*, *Snap forced*).
 ## Contents
 
 - [Tier S](#tier-s) (1)
-- [Tier A](#tier-a) (2)
+- [Tier A](#tier-a) (3)
 - [Tier B](#tier-b) (2)
-- [Tier C](#tier-c) (2)
+- [Tier C](#tier-c) (3)
 
 <!-- The list below is generated from entries/*.yaml by scripts/gen_awesome_readme.py. Edit the YAML, not this section. -->
 
@@ -91,30 +93,34 @@ The single distro built around the actual demands of a 2026 AI workstation. NVID
 
 ## Tier A
 
-No "Winner" status, but the best choices outside of Tier S. Arch gives you the best long-term ergonomics if you are happy to spend a weekend configuring the machine — current packages, the best wiki in Linux, and AUR recipes for every CUDA / NVIDIA / ROCm release. Pop!_OS is the opposite trade: it works out of the box with the NVIDIA driver included, on an Ubuntu LTS base that arrives late.
+No "Winner" status, but the best choices outside of Tier S, best first. Arch gives you the best long-term ergonomics if you are happy to spend a weekend configuring the machine — current packages, the best wiki in Linux, and AUR recipes for every CUDA / NVIDIA / ROCm release. Pop!_OS is the opposite trade: it works out of the box with the NVIDIA driver included, on an Ubuntu LTS base that arrives late. Omarchy is Arch with the weekend already spent for you, coding agents and local models included, a month behind Arch by default.
 
-- **[Arch Linux](https://archlinux.org)** — 🟡 Setup ritual · Rolling · AUR · Maximum transparency · Best wiki in Linux · pacman  
-  Vanilla Arch. The 2020-era "breaks every Tuesday" reputation is outdated in 2026. Setup is a project, not an install — but configure everything yourself and you get maximum transparency, current packages, and the best wiki in Linux. AUR has a recipe for every CUDA / NVIDIA / ROCm release.
 - **[Pop!_OS (COSMIC)](https://system76.com/pop)** — 🟡 LTS base, arrives late · COSMIC desktop · Rust DE · No snap (Flatpak) · NVIDIA ISO · Own kernel + driver · Ubuntu 26.04 base  
   System76's Pop!_OS with the COSMIC desktop — Rust-based, the only fully from-scratch desktop project in this category. COSMIC went stable with Pop!_OS 24.04 LTS on 2025-12-11, and Pop!_OS 26.04 LTS followed on 2026-11-24. System76 strips snap (Flatpak is the default), ships a dedicated NVIDIA ISO with the proprietary driver preinstalled, and carries its own kernel and driver on top of the base. The one trade-off is the base: an Ubuntu LTS, and the 26.04 release came seven months after Ubuntu 26.04 itself.
+- **[Omarchy](https://omarchy.org)** — 🟡 Stable runs a month behind Arch · Arch base · Hyprland · 20+ coding agents packaged · Local models built in · DGX Spark / RTX Spark images · Snapshot on every update  
+  Arch with the setup already done, by DHH, and the distro built most openly around AI agents. Launchers for more than twenty coding agents (Claude Code, Codex, OpenCode, Pi, Qwen Code and others), each new release packaged within the hour. Since 4.6 (2026-12-02) those agents can run on a model on your own machine: `omarchy models list` shows what fits your hardware, and the NVIDIA container toolkit comes installed on NVIDIA machines. There are images for the DGX Spark and RTX Spark too. Every update takes a snapshot you can boot back into. The one trade-off: the stable channel runs a month behind Arch, so new NVIDIA drivers arrive later than on CachyOS, unless you switch to the edge channel. The desktop is Hyprland, driven from the keyboard.
+- **[Arch Linux](https://archlinux.org)** — 🟡 Setup ritual · Rolling · AUR · Maximum transparency · Best wiki in Linux · pacman  
+  Vanilla Arch. The 2020-era "breaks every Tuesday" reputation is outdated in 2026. Setup is a project, not an install — but configure everything yourself and you get maximum transparency, current packages, and the best wiki in Linux. AUR has a recipe for every CUDA / NVIDIA / ROCm release.
 
 ## Tier B
 
 These distros will run AI workloads, but each has a known friction point you will hit within the first week: SELinux + container permissions, or a snap-and-Pro upsell pipeline that ships with the system. Workable, with eyes open.
 
-- **[Fedora Workstation 45](https://fedoraproject.org/workstation)** — 🟡 With caveats · Fedora 45 · Wayland / PipeWire / HDR · SELinux friction · NVIDIA via RPMFusion · 6mo release breaks  
-  Best preview of where the Linux desktop is going — Wayland, PipeWire, HDR first. But SELinux fights AI tooling (containers blocked, mounts denied), NVIDIA needs RPMFusion + signed kernel modules + reboot dance, and 6-month release upgrades break things. Great desktop, not a great AI workstation. Cutting edge has a cost.
 - **[Ubuntu 26.04 LTS](https://ubuntu.com)** — 🟡 Deprecate (still workable) · Ubuntu 26.04 LTS · Largest CUDA ecosystem · ubuntu-drivers autoinstall · Snap forced · NVIDIA branch behind · Pro motd upsell  
   Industry default — every CUDA guide on the internet assumes Ubuntu; `ubuntu-drivers autoinstall` works on day one. But: Lambda Stack still stops at 24.04 (its installer refuses 26.04), `apt install firefox` gives you a snap, NVIDIA stays on the 595 production branch (595.91.07 in updates on 2026-10-05, while NVIDIA itself is at 595.104.02) and the 615 branch, out since 2026-09-09, has only reached -proposed (2026-09-29), Pro tier upsell printed in the terminal motd, desktop team skeleton crew. The path every CUDA guide assumes — and that is the entire argument for it. Nova's editorial verdict: switch away.
+- **[Fedora Workstation 45](https://fedoraproject.org/workstation)** — 🟡 With caveats · Fedora 45 · Wayland / PipeWire / HDR · SELinux friction · NVIDIA via RPMFusion · 6mo release breaks  
+  Best preview of where the Linux desktop is going — Wayland, PipeWire, HDR first. But SELinux fights AI tooling (containers blocked, mounts denied), NVIDIA needs RPMFusion + signed kernel modules + reboot dance, and 6-month release upgrades break things. Great desktop, not a great AI workstation. Cutting edge has a cost.
 
 ## Tier C
 
-Positioned for a different use case — set-and-forget servers or identical-fleet reproducibility — and wrong for an AI workstation in 2026 specifically. Each one is still a great Linux distro for its actual job; just not this one.
+The best at another job: a fleet of identical machines (NixOS), a server you set up once and forget (Debian), somebody's first Linux after Windows (Mint). A must-see for that job, and not our pick for an AI workstation.
 
-- **[Debian 13 (Trixie)](https://debian.org)** — 🔴 No for AI desktop · Debian 13 Trixie · Set-and-forget server · DKMS dance · Non-free + headers needed · 2-yr stable cycle  
-  Best set-and-forget SERVER distro — rock-solid, conservative, runs forever. Wrong for an AI desktop in 2026. NVIDIA drivers live in non-free + contrib; DKMS silently fails unless you install kernel-headers first; stable and backports both still ship the 550.163.01 driver (`550.163.01-4~bpo13+1`), and it fails to build against the 7.2 kernel now in trixie-backports (Debian bug #1148283, 2026-09-18). 2-year stable release cycle = ancient packages — "from when AI meant chess engines."
-- **[NixOS 26.11](https://nixos.org)** — 🔴 Specific use only · NixOS 26.11 · Reproducible (flakes) · Steep Nix learning curve · Fleet-friendly · Genius + unpaid labour  
+- **[NixOS 26.11](https://nixos.org)** — 🔵 Best for identical machines · NixOS 26.11 · Reproducible (flakes) · Steep Nix learning curve · Fleet-friendly · Genius + unpaid labour  
   Reproducibility gold standard — pin your CUDA version, kernel, and PyTorch build in a flake; your colleague clones the flake and gets the identical environment six months later. But: Nix language is a math proof, flakes still "experimental" after years, your Bluetooth headset becomes a packaging project, your bank's .deb installer becomes a packaging project. Specific use only: fleets of identical workstations, not a single desktop.
+- **[Debian 13 (Trixie)](https://debian.org)** — 🔵 Best set-and-forget server · Debian 13 Trixie · Set-and-forget server · DKMS dance · Non-free + headers needed · 2-yr stable cycle  
+  Best set-and-forget SERVER distro — rock-solid, conservative, runs forever. Wrong for an AI desktop in 2026. NVIDIA drivers live in non-free + contrib; DKMS silently fails unless you install kernel-headers first; stable and backports both still ship the 550.163.01 driver (`550.163.01-4~bpo13+1`), and it fails to build against the 7.2 kernel now in trixie-backports (Debian bug #1148283, 2026-09-18). 2-year stable release cycle = ancient packages — "from when AI meant chess engines."
+- **[Linux Mint 27](https://linuxmint.com)** — 🔵 Best first Linux · Ubuntu 26.04 LTS base · Cinnamon · No snap · Supported until 2031 · Drivers arrive late  
+  The Linux to give somebody who has only ever used Windows. Cinnamon looks and works the way they expect, everything runs out of the box, and Mint refuses snap. Mint 27 "Adrien" came out in December 2026 on the Ubuntu 26.04 base and is supported until 2031. NVIDIA drivers install from the Driver Manager in a few clicks. For an AI workstation the slow base is the limit: drivers and kernel follow Ubuntu LTS, so the newest cards and CUDA releases arrive late.
 
 <!-- LIST:END -->
 

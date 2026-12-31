@@ -63,11 +63,13 @@ To be on the list:
 
 - **🟢 Tier S — Winner.** The one to install. Single entry: CachyOS.
 - **🟡 Tier A — Runner-up.** Excellent for AI work, with one trade-off
-  you accept up front: a setup ritual (Arch) or an LTS base that arrives late (Pop!_OS).
+  you accept up front: an LTS base that arrives late (Pop!_OS), a stable
+  channel a month behind Arch (Omarchy) or a setup ritual (Arch).
 - **🟡 Tier B — With caveats.** Will run AI workloads, but with known
   friction — driver lag or packaging quirks.
-- **🔴 Tier C — Not for an AI desktop.** Either positioned for a
-  different use case (server / fleet), or actively deprecated for AI.
+- **🔵 Tier C — Best at another job.** The one to take for a fleet (NixOS),
+  a server (Debian) or a first Linux after Windows (Mint), not for an AI
+  workstation.
 
 The per-entry tag pills carry the specific reasons (e.g. *NVIDIA ~2
 releases behind*, *btrfs default*, *DKMS dance*, *Snap forced*).

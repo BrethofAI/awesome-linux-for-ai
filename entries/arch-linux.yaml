@@ -3,7 +3,7 @@ slug: arch-linux
 url: https://archlinux.org
 category: tier-a
 category_label: Tier A
-tagline: 'Vanilla Arch. The 2020-era "breaks every Tuesday" reputation is outdated in 2026. Setup is a project, not an install — but configure everything yourself and you get maximum transparency, current packages, and the best wiki in Linux. AUR has a recipe for every CUDA / NVIDIA / ROCm release.'
+tagline: Vanilla Arch. The 2020-era "breaks every Tuesday" reputation is outdated in 2026. Setup is a project, not an install — but configure everything yourself and you get maximum transparency, current packages, and the best wiki in Linux. AUR has a recipe for every CUDA / NVIDIA / ROCm release.
 tags:
 - 🟡 Setup ritual
 - Rolling
@@ -15,3 +15,4 @@ list: linux-for-ai
 added: '2026-04-30'
 category_order: 1
 verified: '2026-10-05'
+rank: 3
