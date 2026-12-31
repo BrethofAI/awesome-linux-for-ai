@@ -2,15 +2,15 @@ name: CachyOS
 slug: cachyos
 url: https://cachyos.org
 category: tier-s
-category_label: Tier S
-tagline: 'Nova''s pick for best OS for local AI in 2026. linux-cachyos kernel (EEVDF + Clang LTO + AutoFDO/Propeller by default; BORE one package away in linux-cachyos-bore), x86-64-v3 compiled packages, LTO + PGO + BOLT optimisations, Limine bootloader, NVIDIA driver updates within about a day (615.71.09: NVIDIA release 2026-09-09, CachyOS package 2026-09-10, in the repos 2026-09-11), btrfs with snapshots on by default (30-second rollback). Same Arch wiki applies; pacman + paru is the friendliest install experience in this list. Gaming and AI both first-class.'
+category_label: 'Desktop: the best'
+tagline: 'The best desktop Linux there is, and nobody else wins a single round against it: not on drivers, not on upkeep, not on installing software, and not as the first Linux for somebody coming from Windows. People said for years that a Linux desktop like this could not be done, and CachyOS did it. NVIDIA drivers land within about a day (615.71.09: NVIDIA release 2026-09-09, CachyOS package 2026-09-10, in the repos 2026-09-11). The linux-cachyos kernel is tuned (EEVDF, Clang LTO, AutoFDO/Propeller by default; BORE one package away in linux-cachyos-bore), the packages are compiled for modern processors (x86-64-v3, LTO, PGO, BOLT), and btrfs snapshots are on by default, so a bad update is undone from the Limine boot menu in 30 seconds. The whole Arch wiki applies. Gaming and AI are both first-class. Also Nova''s pick for local AI in 2026.'
 tags:
-- 🟢 Winner
+- 🟢 Best desktop
+- Best first Linux after Windows
+- NVIDIA drivers within a day
 - AutoFDO + Propeller kernel
-- x86-64-v3
-- LTO/PGO/BOLT
-- NVIDIA hot updates
-- btrfs default
+- x86-64-v3 packages
+- btrfs snapshots by default
 - pacman + paru
 - KDE polish
 list: linux-for-ai

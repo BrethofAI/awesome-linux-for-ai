@@ -1,19 +1,17 @@
-name: Ubuntu 26.04 LTS
+name: Ubuntu Server 26.04 LTS
 slug: ubuntu
-url: https://ubuntu.com
-category: tier-b
-category_label: Tier B
-tagline: 'Industry default — every CUDA guide on the internet assumes Ubuntu; `ubuntu-drivers autoinstall` works on day one. But: Lambda Stack still stops at 24.04 (its installer refuses 26.04), `apt install firefox` gives you a snap, NVIDIA stays on the 595 production branch (595.91.07 in updates on 2026-10-05, while NVIDIA itself is at 595.104.02) and the 615 branch, out since 2026-09-09, has only reached -proposed (2026-09-29), Pro tier upsell printed in the terminal motd, desktop team skeleton crew. The path every CUDA guide assumes — and that is the entire argument for it. Nova''s editorial verdict: switch away.'
+url: https://ubuntu.com/server
+category: server
+category_label: 'Server: the best'
+tagline: 'The best server Linux at the moment, and it is free. An LTS release gets five years of security updates, and nearly every guide for CUDA, Docker or a model server is written for it first, so the answer to your problem already exists. On a server nothing that ruins the desktop edition gets in your way. Ubuntu Desktop is not on this list: it forces snap on you (`apt install firefox` hands you one), ships NVIDIA drivers late (the 615 branch, out since 2026-09-09, had only reached -proposed by 2026-09-29), and advertises Ubuntu Pro in your terminal.'
 tags:
-- 🟡 Deprecate (still workable)
-- Ubuntu 26.04 LTS
-- Largest CUDA ecosystem
-- ubuntu-drivers autoinstall
-- Snap forced
-- NVIDIA branch behind
-- Pro motd upsell
+- 🟢 Best server
+- Free
+- Five years of updates
+- Most guides written for it
+- Not the desktop edition
 list: linux-for-ai
 added: '2026-04-30'
 category_order: 2
-verified: '2026-10-05'
+verified: '2026-12-31'
 rank: 1

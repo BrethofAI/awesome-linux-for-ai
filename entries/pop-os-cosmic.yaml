@@ -2,8 +2,8 @@ name: Pop!_OS (COSMIC)
 slug: pop-os-cosmic
 url: https://system76.com/pop
 category: tier-a
-category_label: Tier A
-tagline: 'System76''s Pop!_OS with the COSMIC desktop — Rust-based, the only fully from-scratch desktop project in this category. COSMIC went stable with Pop!_OS 24.04 LTS on 2025-12-11, and Pop!_OS 26.04 LTS followed on 2026-11-24. System76 strips snap (Flatpak is the default), ships a dedicated NVIDIA ISO with the proprietary driver preinstalled, and carries its own kernel and driver on top of the base. The one trade-off is the base: an Ubuntu LTS, and the 26.04 release came seven months after Ubuntu 26.04 itself.'
+category_label: 'Desktop: the runners-up'
+tagline: 'System76''s Pop!_OS with the COSMIC desktop — Rust-based, the only fully from-scratch desktop project in this category. COSMIC went stable with Pop!_OS 24.04 LTS on 2025-12-11, and Pop!_OS 26.04 LTS followed on 2026-11-24. System76 strips snap (Flatpak is the default), ships a dedicated NVIDIA ISO with the proprietary driver preinstalled, and carries its own kernel and driver on top of the base. The price is the base: an Ubuntu LTS with the older packages that brings, and the 26.04 release came seven months after Ubuntu 26.04 itself.'
 tags:
 - 🟡 LTS base, arrives late
 - COSMIC desktop

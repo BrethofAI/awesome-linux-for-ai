@@ -2,8 +2,8 @@ name: Omarchy
 slug: omarchy
 url: https://omarchy.org
 category: tier-a
-category_label: Tier A
-tagline: 'Arch with the setup already done, by DHH, and the distro built most openly around AI agents. Launchers for more than twenty coding agents (Claude Code, Codex, OpenCode, Pi, Qwen Code and others), each new release packaged within the hour. Since 4.6 (2026-12-02) those agents can run on a model on your own machine: `omarchy models list` shows what fits your hardware, and the NVIDIA container toolkit comes installed on NVIDIA machines. There are images for the DGX Spark and RTX Spark too. Every update takes a snapshot you can boot back into. The one trade-off: the stable channel runs a month behind Arch, so new NVIDIA drivers arrive later than on CachyOS, unless you switch to the edge channel. The desktop is Hyprland, driven from the keyboard.'
+category_label: 'Desktop: the runners-up'
+tagline: 'Arch with the setup already done, by DHH, and the distro built most openly around AI agents. Launchers for more than twenty coding agents (Claude Code, Codex, OpenCode, Pi, Qwen Code and others), each new release packaged within the hour. Since 4.6 (2026-12-02) those agents can run on a model on your own machine: `omarchy models list` shows what fits your hardware, and the NVIDIA container toolkit comes installed on NVIDIA machines. There are images for the DGX Spark and RTX Spark too. Every update takes a snapshot you can boot back into. What it costs you: the stable channel runs a month behind Arch, so new NVIDIA drivers arrive later than on CachyOS, unless you switch to the edge channel. And the desktop is Hyprland, driven from the keyboard, with DHH''s choices made for you: you like that or you don''t.'
 tags:
 - 🟡 Stable runs a month behind Arch
 - Arch base

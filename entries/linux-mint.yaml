@@ -2,13 +2,13 @@ name: Linux Mint 27
 slug: linux-mint
 url: https://linuxmint.com
 category: tier-c
-category_label: Tier C
-tagline: 'The Linux to give somebody who has only ever used Windows. Cinnamon looks and works the way they expect, everything runs out of the box, and Mint refuses snap. Mint 27 "Adrien" came out in December 2026 on the Ubuntu 26.04 base and is supported until 2031. NVIDIA drivers install from the Driver Manager in a few clicks. For an AI workstation the slow base is the limit: drivers and kernel follow Ubuntu LTS, so the newest cards and CUDA releases arrive late.'
+category_label: For one special job
+tagline: 'Our soft spot. Mint was one of the first Linuxes we spent a long time on, and we still like its interface: Cinnamon is calm, familiar and stays out of your way, and Mint refuses snap. We think it has gone in the wrong direction since, and CachyOS is now the better first Linux. Mint 27 "Adrien" came out in December 2026 on the Ubuntu 26.04 base and is supported until 2031, so drivers and kernel follow Ubuntu LTS and arrive late for new cards.'
 tags:
-- 🔵 Best first Linux
-- Ubuntu 26.04 LTS base
+- 🔵 Soft spot
 - Cinnamon
 - No snap
+- Ubuntu 26.04 LTS base
 - Supported until 2031
 - Drivers arrive late
 list: linux-for-ai

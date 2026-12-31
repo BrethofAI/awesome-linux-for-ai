@@ -42,11 +42,9 @@ running models on your own GPU**:
 - Is there btrfs + snapshots to roll back a broken driver update?
 - Is the desktop usable for the other 90% of your time at the machine?
 
-Editorial alignment: where this list and Nova's ep_002 verdicts agree,
-they agree. Where the list places Ubuntu B and Nova says 🔴 — that's
-the operational vs editorial split: Ubuntu IS still the path every CUDA
-tutorial assumes today. Nova's episode is the
-opinionated argument for moving off it. Both are true at once.
+**Where is Ubuntu Desktop?** Not here. Ubuntu Server is our pick for a
+server; the desktop edition is not a pick for anything. Nova's episode has
+the long argument for moving off it.
 
 ## Inclusion rules
 
@@ -56,20 +54,15 @@ To be on the list:
 - Active maintenance — a release, point release, or kernel rebase in
   the last 12 months.
 - A real artefact (not a "coming soon" landing page).
-- One of the best of its kind: we would tell a friend to look at it.
-  Everything else stays off the list.
+- The best of the best at its job. Working, popular or well known is not
+  enough. The one entry marked 🔴 is here as a warning.
 
-## Tier legend
+## How to read it
 
-- **🟢 Tier S — Winner.** The one to install. Single entry: CachyOS.
-- **🟡 Tier A — Runner-up.** Excellent for AI work, with one trade-off
-  you accept up front: an LTS base that arrives late (Pop!_OS), a stable
-  channel a month behind Arch (Omarchy) or a setup ritual (Arch).
-- **🟡 Tier B — With caveats.** Will run AI workloads, but with known
-  friction — driver lag or packaging quirks.
-- **🔵 Tier C — Best at another job.** The one to take for a fleet (NixOS),
-  a server (Debian) or a first Linux after Windows (Mint), not for an AI
-  workstation.
+- **🟢 The best.** The one to install: CachyOS on a desktop, Ubuntu Server
+  on a server.
+- **🟡 The runners-up.** Excellent, with trade-offs. The entry says which.
+- **🔵 For one special job.** Good at that, and not for an AI workstation.
+- **🔴 Not our pick.** Often recommended elsewhere, and why we don't.
 
-The per-entry tag pills carry the specific reasons (e.g. *NVIDIA ~2
-releases behind*, *btrfs default*, *DKMS dance*, *Snap forced*).
+The pills on each entry carry the specific reasons.

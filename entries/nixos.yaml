@@ -2,8 +2,8 @@ name: NixOS 26.11
 slug: nixos
 url: https://nixos.org
 category: tier-c
-category_label: Tier C
-tagline: 'Reproducibility gold standard — pin your CUDA version, kernel, and PyTorch build in a flake; your colleague clones the flake and gets the identical environment six months later. But: Nix language is a math proof, flakes still "experimental" after years, your Bluetooth headset becomes a packaging project, your bank''s .deb installer becomes a packaging project. Specific use only: fleets of identical workstations, not a single desktop.'
+category_label: For one special job
+tagline: 'Reproducibility gold standard — pin your CUDA version, kernel, and PyTorch build in a flake; your colleague clones the flake and gets the identical environment six months later. But: Nix language is a math proof, flakes still "experimental" after years, your Bluetooth headset becomes a packaging project, your bank''s .deb installer becomes a packaging project. For places where every machine must be provably the same, a bank for example. Not for a single desktop.'
 tags:
 - 🔵 Best for identical machines
 - NixOS 26.11

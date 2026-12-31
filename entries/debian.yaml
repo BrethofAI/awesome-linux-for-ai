@@ -2,14 +2,15 @@ name: Debian 13 (Trixie)
 slug: debian
 url: https://debian.org
 category: tier-c
-category_label: Tier C
-tagline: 'Best set-and-forget SERVER distro — rock-solid, conservative, runs forever. Wrong for an AI desktop in 2026. NVIDIA drivers live in non-free + contrib; DKMS silently fails unless you install kernel-headers first; stable and backports both still ship the 550.163.01 driver (`550.163.01-4~bpo13+1`), and it fails to build against the 7.2 kernel now in trixie-backports (Debian bug #1148283, 2026-09-18). 2-year stable release cycle = ancient packages — "from when AI meant chess engines."'
+category_label: For one special job
+tagline: 'The steady one: conservative, runs for years, and a more honest desktop than Ubuntu, because nobody is selling you anything on it. Not for an AI desktop, though: NVIDIA drivers live in non-free + contrib; DKMS silently fails unless you install kernel-headers first; stable and backports both still ship the 550.163.01 driver (`550.163.01-4~bpo13+1`), and it fails to build against the 7.2 kernel now in trixie-backports (Debian bug #1148283, 2026-09-18). A new stable release comes every two years, so the packages are old.'
 tags:
-- 🔵 Best set-and-forget server
+- 🔵 Set it up once, leave it alone
+- Better desktop than Ubuntu
 - Debian 13 Trixie
-- Set-and-forget server
+- No upsell
+- Old NVIDIA driver
 - DKMS dance
-- Non-free + headers needed
 - 2-yr stable cycle
 list: linux-for-ai
 added: '2026-04-30'
