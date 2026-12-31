@@ -57,7 +57,7 @@ def load_entries(repo_dir: Path) -> list[dict]:
 
 def anchor(label: str) -> str:
     s = label.lower()
-    for ch in "/()&·,.:":
+    for ch in "/()&·,.—'’:":
         s = s.replace(ch, "")
     return s.replace(" ", "-")
 
